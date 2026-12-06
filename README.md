@@ -1,6 +1,6 @@
 ### Wassup 👋
 
-Feshman in university with a passion for Programming and Engineering
+Feshman at Rose-Hulman Institute Of Technology with a passion for Programming and Engineering
 
 <details>
 <summary>
